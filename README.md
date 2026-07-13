@@ -1,3 +1,25 @@
+# 💫 Hi 👋, I'm Avni Jain
+
+**A Passionate Full Stack Developer | React Developer | C++ Programmer | Aspiring Software Engineer from India **
+
+💻 I love building modern web applications and solving real-world problems through code.
+
+📧 **Email:** avni34381@gmail.com
+
+---
+
+## 🚀 About Me
+
+- 🎓 **B.Tech in Computer Science & Engineering (2027)**
+- 💼 **Software Development Intern at SFA Technologies**
+- 🔭 **Currently working on:** Job Portal using Next.js, TypeScript, Drizzle ORM & MySQL
+- 🌱 **Currently learning:** ASP.NET Core, System Design & Advanced DSA
+- 👯 **Looking to collaborate on:** Open Source Projects & Full Stack Web Applications
+- 🤝 **Looking for help with:** Cloud Deployment & Microservices
+- 💬 **Ask me about:** React, Next.js, Node.js, C++, DSA, TypeScript
+- 📫 **Reach me at:** avni34381@gmail.com
+- ⚡ **Fun Fact:** I enjoy turning ideas into real applications and love solving coding challenges.
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_avni_jain_90) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/avni jain) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:avni34381@gmail.com) 
